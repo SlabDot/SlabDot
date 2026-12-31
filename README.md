@@ -30,11 +30,11 @@ I build web apps and multiplayer games, and I study Mathematics at the Universit
 
 | Project | Worth a look |
 |---|---|
-| [Kart Racing Lobby](https://github.com/SlabDot/kart-racing-lobby-clean) | Own kart physics, 18 bytes per kart on the network, bots that drive the real simulation |
-| [Tank Trouble](https://github.com/SlabDot/tank-artillery-clean) | Ground you can destroy, shots planned by the server, bots that try about 58 shots before they fire |
-| [Joe](https://github.com/SlabDot/joe-coop-horror-clean) | A horror AI that sees, hears, finds its way out when stuck and learns from its catches |
-| [KartGame](https://github.com/SlabDot/kart-game-clean) | A whole game interface in React, checkpoints checked by the server |
-| [Voxel Grid System](https://github.com/SlabDot/voxel-grid-system-clean) | Block building on a 3D grid, with plots, permissions and save slots |
+| [Kart Racing Lobby](https://github.com/SlabDot/kart-racing) | Own kart physics, 18 bytes per kart on the network, bots that drive the real simulation |
+| [Tank Trouble](https://github.com/SlabDot/tank-trouble) | Ground you can destroy, shots planned by the server, bots that try about 58 shots before they fire |
+| [Joe](https://github.com/SlabDot/joe-horror) | A horror AI that sees, hears, finds its way out when stuck and learns from its catches |
+| [KartGame](https://github.com/SlabDot/kart-hill-climb) | A whole game interface in React, checkpoints checked by the server |
+| [Voxel Grid System](https://github.com/SlabDot/voxel-building) | Block building on a 3D grid, with plots, permissions and save slots |
 
 ## What I use
 
